@@ -18,8 +18,8 @@
       <img class="brand-mark" src="assests/images/logo.jpg" alt="Asian Hospitality Academy logo">
       <span class="brand-name">ASIAN HOSPITALITY ACADEMY<small>SKILLS FOR A WORLD OF OPPORTUNITY</small></span>
     </a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav">
+    <button class="menu-toggle" aria-label="Open navigation" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="main-nav">
       <a href="#home">Home</a><a href="#about">About</a><a href="#courses">Courses</a>
       <a href="#founder">Founder</a><a href="#life">Academy Life</a>
       <a class="nav-cta" href="#contact">Enquire Now <span>↗</span></a>
@@ -85,8 +85,8 @@
     </section>
 
     <section class="founder section-pad" id="founder">
-      <div class="founder-visual"><div class="founder-placeholder"><span>AHA</span><small>FOUNDER PORTRAIT</small></div><div class="founder-caption">LEADERSHIP · VISION · HOSPITALITY</div></div>
-      <div class="founder-copy"><p class="eyebrow">A MESSAGE FROM OUR LEADERSHIP</p><h2>Meet the <em>founder.</em></h2><p class="founder-note">A founder’s vision gives an academy its direction. This space is reserved for the founder’s story, professional background and message to future students.</p><div class="profile-pending"><strong>Founder profile coming soon</strong><span>Please provide the founder’s confirmed name, photograph, designation, biography and message to publish this section accurately.</span></div></div>
+      <div class="founder-visual"><img class="founder-photo" src="assests/images/founder.png" alt="Founder of Asian Hospitality Academy"><div class="founder-caption">LEADERSHIP · VISION · HOSPITALITY</div></div>
+      <div class="founder-copy"><p class="eyebrow">A MESSAGE FROM OUR LEADERSHIP</p><h2>Meet our <em>founder.</em></h2><p class="founder-note">Committed to practical learning and professional growth in hospitality, our founder helps guide the academy’s vision and student experience.</p></div>
     </section>
 
     <section class="gallery academy-life" id="life">
@@ -100,15 +100,15 @@
 
     <section class="contact section-pad" id="contact">
       <div class="contact-copy"><p class="eyebrow">TAKE THE FIRST STEP</p><h2>Your future in<br>hospitality <em>starts here.</em></h2><p>Want to know about upcoming batches, course duration, fees or admission requirements? Send us an enquiry and the academy team can guide you.</p>
-        <div class="location-info"><p class="eyebrow">VISIT OR CONTACT US</p><address>Srijana Chwok, Pokhara,<br>Gandaki Province 33700</address><div class="contact-details"><a href="tel:+97761452126">Phone: 061-452126</a><a href="https://wa.me/9779812351226" target="_blank" rel="noopener">WhatsApp: +977 981-2351226 <span>↗</span></a><a href="mailto:rabinghale12@gmail.com">Email: rabinghale12@gmail.com <span>↗</span></a></div><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Srijana+Chwok%2C+Pokhara%2C+Gandaki+Province+33700" target="_blank" rel="noopener">Open in Google Maps <span>↗</span></a><iframe class="contact-map" title="Map showing Srijana Chwok, Pokhara" src="https://www.google.com/maps?q=Srijana%20Chwok%2C%20Pokhara%2C%20Gandaki%20Province%2033700&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+        <div class="location-info"><p class="eyebrow">VISIT OR CONTACT US</p><div class="location-heading"><address>Srijana Chwok, Pokhara,<br>Gandaki Province 33700</address><nav class="contact-socials" aria-label="Contact and social links"><a href="tel:+97761452126" aria-label="Phone: 061-452126"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.32.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2Z"/></svg></a><a href="https://wa.me/9779812351226" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9.8 9.8 0 0 0-8.45 14.77L2.3 22l5.36-1.4A10 10 0 1 0 12 2Zm0 17.9a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.18.83.85-3.1-.2-.32A8.1 8.1 0 1 1 12 19.9Zm4.45-6.06c-.24-.12-1.43-.7-1.65-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.93-1.18-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.02-.37.1-.49.1-.1.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.47-.4-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.68 2.57 4.08 3.6.57.25 1.01.4 1.36.51.57.18 1.08.15 1.49.09.46-.07 1.43-.58 1.63-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28Z"/></svg></a><a href="mailto:rabinghale12@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm9 7.2L20.2 7H3.8L12 12.2ZM3 17h18V9.3l-9 5.7-9-5.7V17Z"/></svg></a><a href="https://www.facebook.com/profile.php?id=61557075353251" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.4 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.5 1.6-1.5h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.2v3.2H10V22h3.4Z"/></svg></a><a href="https://www.tiktok.com/@asianhospitalityacademy" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 7.2a6 6 0 0 1-3.7-1.3v8.4a6.1 6.1 0 1 1-5.3-6.05v3.4a2.8 2.8 0 1 0 1.9 2.65V2h3.4a6 6 0 0 0 3.7 5.2v0Z"/></svg></a></nav></div><a class="map-link" href="https://www.google.com/maps/place/Asian+hospitality+Academy+Pvt.ltd/@28.211034,83.982039,17z/data=!4m6!3m5!1s0x399595006fb1c0c5:0xa2ea5240d3bfc259!8m2!3d28.2110061!4d83.9820927!16s%2Fg%2F11m73n2p35?hl=en-US&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Open in Maps <span>↗</span></a><iframe class="contact-map" title="Map showing Asian Hospitality Academy in Pokhara" src="https://www.google.com/maps?q=28.2110061%2C83.9820927&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
       </div>
       <form class="enquiry-form" id="enquiryForm">
         <h3>Enquiry form</h3><p>Share a few details and we’ll help you get started.</p>
-        <label for="name">Your name</label><input id="name" name="name" placeholder="Full name" required>
-        <label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="+977" required>
+        <label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Full name" required>
+        <label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+977" required>
         <label for="course">Course of interest</label><select id="course" name="course" required><option value="">Select a course</option><option>Cook</option><option>Bakery</option><option>Barista</option><option>Naan &amp; Tandoori</option><option>Japanese Sushi</option><option>Other / Not sure yet</option></select>
         <label for="message">Message <span>(optional)</span></label><textarea id="message" name="message" rows="3" placeholder="What would you like to know?"></textarea>
-        <button class="btn btn-dark" type="submit">Prepare enquiry <span>↗</span></button><small class="form-hint">This demo opens your email app to send the enquiry. Add the academy’s verified email address in script.js before publishing.</small>
+        <button class="btn btn-dark" type="submit">Send enquiry by email <span>↗</span></button><small class="form-hint">Your email app will open with the enquiry ready to send.</small>
         <p class="form-status" id="formStatus" aria-live="polite"></p>
       </form>
     </section>

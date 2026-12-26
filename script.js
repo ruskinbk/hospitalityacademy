@@ -17,7 +17,7 @@ nav.querySelectorAll('a').forEach(link => {
 document.getElementById('year').textContent = new Date().getFullYear();
 
 // IMPORTANT: Replace this with the academy's verified enquiry email before publishing.
-const ACADEMY_EMAIL = 'REPLACE-WITH-OFFICIAL-EMAIL@example.com';
+const ACADEMY_EMAIL = 'rabinghale12@gmail.com';
 
 document.getElementById('enquiryForm').addEventListener('submit', event => {
   event.preventDefault();
@@ -31,10 +31,5 @@ document.getElementById('enquiryForm').addEventListener('submit', event => {
     `Name: ${name}\nPhone: ${phone}\nCourse of interest: ${course}\nMessage: ${message}`
   );
 
-  if (ACADEMY_EMAIL.startsWith('REPLACE-')) {
-    document.getElementById('formStatus').textContent =
-      'The enquiry form is ready. Add the academy’s official email address in script.js to enable email submission.';
-    return;
-  }
   window.location.href = `mailto:${ACADEMY_EMAIL}?subject=${subject}&body=${body}`;
 });
