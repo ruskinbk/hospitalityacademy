@@ -69,6 +69,42 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @media(max-width:900px){.contact{grid-template-columns:minmax(0,1fr) minmax(320px,.9fr);gap:28px}}
 @media(max-width:700px){.contact{grid-template-columns:1fr;gap:30px}.location-info{margin-top:24px}.enquiry-form{margin-top:0}}
 
+@media(max-width:700px){
+  .academy-life{padding-inline:6%;overflow:hidden}
+  .facebook-feed{width:100%;min-width:0;grid-template-columns:minmax(0,1fr);gap:16px;padding:0}
+  .facebook-photo-frame{width:100%;min-width:0;max-width:100%;height:clamp(480px,72svh,620px);border-radius:3px}
+  .contact{width:100%;min-width:0}
+  .contact-copy,.location-info,.enquiry-form{width:100%;min-width:0}
+  .location-heading{width:100%;align-items:flex-start;flex-direction:column;gap:12px}
+  .contact-socials{max-width:100%;gap:8px}
+  .contact-socials a{width:40px;height:40px}
+  .contact-map{width:100%;max-width:100%;height:260px;margin-top:0}
+  .enquiry-form{padding:24px 18px}
+  .enquiry-form input,.enquiry-form select,.enquiry-form textarea{max-width:100%}
+  .footer{width:100%;padding:30px 6% 22px;align-items:flex-start;gap:16px}
+  .footer-brand{width:100%;max-width:100%;gap:10px;align-items:center}
+  .footer-brand .brand-mark{width:54px;height:54px;flex-basis:54px}
+  .footer-brand .brand-name{min-width:0;max-width:calc(100% - 64px);white-space:normal;overflow-wrap:anywhere;font-size:9px;letter-spacing:.06em}
+  .footer-brand .brand-name small{font-size:7px;letter-spacing:.08em;line-height:1.5}
+  .footer>div{width:100%;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px}
+  .footer>div a{min-height:42px}
+  .footer>small{line-height:1.6}
+}
+@media(max-width:380px){
+  .brand-name{font-size:8px;letter-spacing:.04em}
+  .brand-name small{font-size:6px}
+  .contact-socials{gap:6px}
+  .contact-socials a{width:38px;height:38px}
+  .facebook-photo-frame{height:500px}
+}
+
+/* Keep embedded social and map content flush with their section backgrounds. */
+.facebook-photo-frame{height:460px;background:transparent;border:0;border-radius:0;box-shadow:none}
+.contact-map{background:transparent;border:0;border-radius:0;box-shadow:none}
+@media(max-width:1300px){.facebook-photo-frame{height:500px}}
+@media(max-width:700px){.facebook-photo-frame{height:520px}}
+@media(max-width:380px){.facebook-photo-frame{height:500px}}
+
 /* Final layout pass: consistent spacing, stronger readability, and easier controls. */
 html{scroll-padding-top:112px}
 body{overflow-x:hidden;-webkit-font-smoothing:antialiased}
