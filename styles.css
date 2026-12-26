@@ -222,3 +222,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .footer>div{gap:14px}
 }
 
+/* Facebook SDK posts size to their content instead of fixed iframe heights. */
+.facebook-feed{background:transparent;overflow:visible}
+.facebook-photo-embed{display:block;width:100%;min-width:0;max-width:500px;margin-inline:auto}
+@media(max-width:700px){.academy-life{padding-inline:6%}.facebook-feed{grid-template-columns:minmax(0,1fr);width:100%}.facebook-photo-embed{width:100%;max-width:100%}}
+
